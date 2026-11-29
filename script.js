@@ -1,0 +1,1 @@
+document.getElementById('contact-form').addEventListener('submit',function(e){e.preventDefault();document.getElementById('form-note').textContent='This is a demo form. Messages are not sent yet; connect a form service before launch.';});
